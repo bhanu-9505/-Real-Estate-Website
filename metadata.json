@@ -1,0 +1,6 @@
+{
+  "name": "EstateHub - Real Estate Website & Property Platform",
+  "description": "A feature-rich full-stack real estate platform for browsing, filtering, and inquiring about properties with interactive maps, image galleries, agent portal, loan calculator, and AI home recommendations.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
